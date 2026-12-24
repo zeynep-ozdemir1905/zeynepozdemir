@@ -32,7 +32,7 @@ export function ExperienceSection() {
             </span>
           </>
         }
-        description="From AI chat interfaces in production to client websites and a cross-platform health dashboard."
+        description="From AI chat interfaces in production to client websites and a mobile app design and build."
       />
 
       <ol className="mt-14 space-y-6">

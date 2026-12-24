@@ -72,7 +72,7 @@ const jsonLd = {
   address: { "@type": "PostalAddress", addressLocality: "Calgary", addressRegion: "AB", addressCountry: "CA" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Southern Alberta Institute of Technology (SAIT)" },
   worksFor: { "@type": "Organization", name: "Thrive Creative Ltd" },
-  knowsAbout: ["React", "Next.js", "TypeScript", "Node.js", "GraphQL", "Figma", "Accessibility", "LLM APIs"],
+  knowsAbout: ["React", "Next.js", "TypeScript", "Node.js", "Supabase", "Docker", "Figma", "Accessibility", "LLM APIs"],
   sameAs: socials.filter((s) => s.label !== "Email").map((s) => s.href),
 };
 

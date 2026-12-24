@@ -124,6 +124,7 @@ export const FOOTER_NAV = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
+  { label: "Certifications", href: "#certifications" },
   { label: "Contact", href: "#contact" },
   { label: "Resume (PDF)", href: "/Zeynep_Ozdemir_Resume.pdf" },
 ];
@@ -175,12 +176,12 @@ export const CURRENT_ROLE = {
   role: "Junior Software Engineer (Product)",
   company: "Thrive Creative Ltd",
   since: "Sept 2026",
-  stack: ["TypeScript", "GraphQL", "MySQL"],
+  stack: ["TypeScript", "MySQL", "Docker", "Supabase"],
 };
 
 /** Professional summary — mirrors the resume. */
 export const RESUME_SUMMARY =
-  "Junior software engineer with a frontend and UI/UX foundation, building accessible, responsive products in React, Next.js, and TypeScript. Currently shipping AI chat interfaces and backend services in a product engineering role, collaborating cross-functionally with senior and product engineers. Owns projects end to end, from user research and Figma design through production deployment, and has built serverless AI agents with LLM APIs.";
+  "Junior Software Engineer with a background in frontend development, UI/UX design, and digital marketing. My strongest area is frontend development, where I enjoy building accessible and responsive products using React, Next.js, and TypeScript & JavaScript. I am also developing my full-stack skills through hands-on experience with backend services, databases, and AI-powered products in my current product engineering role. Outside of development, I have worked in digital marketing and content creation through Enactus, giving me a broader understanding of user needs, communication, and product design. I enjoy working through problems, learning new technologies, and taking projects from initial research and design through development and deployment.";
 
 /** AI-assisted development — highlighted in hero, About, and Skills. */
 export const AI_WORKFLOW = {
@@ -210,7 +211,7 @@ export const MARQUEE_ITEMS = [
   "•",
   "Node.js",
   "•",
-  "GraphQL",
+  "Docker",
   "•",
   "Supabase",
   "•",
@@ -253,23 +254,24 @@ export const EXPERIENCE: Experience[] = [
     location: "Calgary, AB",
     type: "Internship",
     bullets: [
-      "Build features for AI-powered products, including conversational chat interfaces and supporting backend services, using TypeScript, MySQL, and GraphQL, contributing to iterative production releases.",
-      "Resolve defects flagged in GitLab merge requests, using Claude to speed up debugging and code review and keep merge requests moving through review.",
-      "Document code architecture in written reports that help the team understand system structure and prioritize improvements.",
-      "Clarify requirements, user flows, and edge cases with product engineers, and report bugs to senior engineers with clear, reproducible detail to align technical decisions with product goals.",
-      "Collaborate with senior and product engineers on iterative releases, applying user-centered design to improve product usability.",
+      "Developed features for AI-powered products, including conversational interfaces and supporting backend services, using TypeScript, MySQL, Docker and Supabase as part of iterative production releases.",
+      "Independently investigated and resolved development issues, debugged unfamiliar codebases, resolved Git merge conflicts, and managed GitLab merge request pipelines to move assigned work through review.",
+      "Collaborated directly with senior and product engineers within the same team, requesting code reviews, incorporating feedback, and taking ownership of troubleshooting issues before escalating when necessary.",
+      "Analyzed validated development tickets, broke down project requirements into manageable tasks, and created technical diagrams and workflow documentation to communicate expected functionality and completed implementations.",
+      "Participated in meetings with designers and engineers to understand product requirements, user flows, and design decisions, contributing suggestions and identifying potential improvements to features and usability.",
     ],
   },
   {
-    date: "July 2026 - Present",
+    date: "July 2026 - August 2026",
     role: "UI/UX Designer and Front-End Developer",
     company: "Project90 UCalgary",
     location: "Calgary, AB",
     type: "Volunteer",
     bullets: [
-      "Designed Figma prototypes and built reusable, accessible React components for a cross-platform health dashboard, using a data-driven architecture so new modules require no UI changes.",
-      "Conducted UX research and analyzed user feedback to refine designs, improving usability and visual consistency across screens.",
-    ],
+      "Led UI/UX design and frontend development for a mobile application, translating project requirements into user flows, wireframes, and interactive Figma prototypes.",
+      "Developed reusable and accessible React components, focusing on responsive layouts, consistent design patterns, and maintainable frontend architecture.",
+      "Conducted UX research and evaluated user feedback to refine interface designs, improve navigation, and create a more intuitive user experience.",
+      "Collaborated with the project team to align design decisions and frontend implementation with application requirements and user needs.",    ],
   },
   {
     date: "June 2026 - July 2026",
@@ -278,10 +280,11 @@ export const EXPERIENCE: Experience[] = [
     location: "Calgary, AB",
     type: "Contract / Summer Internship",
     bullets: [
-      "Sole designer and developer for startup clients, owning the full project lifecycle: client discovery, UX research, design, development, hosting, and handoff.",
-      "Delivered responsive multi-page websites with JavaScript, TypeScript, Tailwind CSS, and Vite, deployed on Vercel with consistent rendering across devices.",
-      "Translated client business goals into cohesive UI designs, managing communication and iterating on stakeholder feedback.",
-    ],
+      "Worked directly with women entrepreneurs through one-on-one client meetings to understand business goals, identify website challenges, and translate their needs into practical design and development solutions.",
+      "Led UX research, wireframing, UI design, and frontend development across five client projects, delivering responsive, multi-page websites using JavaScript, TypeScript, Tailwind CSS, and Vite.",
+      "Managed end-to-end website delivery, from client discovery and design iterations to domain configuration, hosting, and deployment through Vercel.",
+      "Presented design decisions and website functionality during client meetings, incorporated stakeholder feedback, and guided clients through their websites to support ongoing maintenance and independent use.",
+      "Applied user-centered design principles to improve website navigation, accessibility, responsiveness, and overall user experience.",    ],
   },
 ];
 
@@ -294,7 +297,7 @@ export type VolunteerRole = {
 
 export const VOLUNTEER: VolunteerRole[] = [
   {
-    title: "Marketing and Designer",
+    title: "Deputy Marketing Director",
     org: "Enactus SAIT",
     period: "June 2026 - Present",
     description:
@@ -332,10 +335,35 @@ export const EDUCATION = [
   },
 ];
 
+export type Certification = {
+  name: string;
+  issuer: string;
+  status: "In progress" | "Completed";
+  /** When it was completed, e.g. "July 2026" */
+  date?: string;
+  focus: string;
+};
+
+/** Certifications — only list what is true; flip `status` to "Completed" once earned. */
+export const CERTIFICATIONS: Certification[] = [
+  {
+    name: "Google AI Studio",
+    issuer: "Google",
+    status: "Completed",
+    date: "July 2026",
+    focus: "Building and prompting with Gemini models, and shipping LLM-powered features.",
+  },
+  {
+    name: "Claude",
+    issuer: "Anthropic",
+    status: "In progress",
+    focus: "Working effectively with Claude for coding, debugging, and AI-assisted development.",
+  },
+];
 export const SKILL_GROUPS = [
   {
     group: "Languages",
-    items: ["TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "SQL (MySQL)"],
+    items: ["TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3"],
   },
   {
     group: "Frontend",
@@ -351,11 +379,11 @@ export const SKILL_GROUPS = [
   },
   {
     group: "Backend & AI",
-    items: ["Node.js", "GraphQL", "Serverless Functions (Vercel)", "Supabase", "LLM APIs (Gemini)", "Resend"],
+    items: ["Node.js", "Serverless Functions (Vercel)", "Supabase", "SQL (MySQL)", "LLM APIs (Gemini)", "Claude"],
   },
   {
     group: "Design",
-    items: ["Figma", "UX Research", "Prototyping", "User Testing", "Marketing"],
+    items: ["Figma", "UX Research", "Prototyping", "User Testing", "Digital Marketing"],
   },
   {
     group: "Tools & Practices",
@@ -363,15 +391,14 @@ export const SKILL_GROUPS = [
       "Git",
       "GitHub",
       "GitLab",
-      "Merge Requests & Code Review",
+      "Merge Requests and Code Review",
       "Agile/Scrum",
       "Debugging",
+      "CI/CD Pipelines",
       "Testing",
+      "Claude",
+      "Cursor",
     ],
-  },
-  {
-    group: "AI-Assisted Development",
-    items: ["Claude", "Gemini", "Cursor"],
   },
 ];
 
@@ -390,9 +417,9 @@ export const projects: Project[] = [
     github: "https://github.com/crv0326/real-estate-AI-agent",
     outcome: "Faster first responses to prospects, with every lead captured and followed up automatically.",
     contribution:
-      "Designed, prototyped, and deployed the agent on Vercel; authored the technical specification covering architecture, data flow, and APIs.",
+      "Partnered with a teammate to design and prototype the agent, deployed on Vercel; authored the technical specification covering architecture, data flow, and APIs.",
     details:
-      "Integrated Gemini for conversation handling, Supabase for lead storage, and Resend for automated follow-up emails. Authored a technical specification covering architecture, data flow, and APIs, demonstrating end-to-end AI solution development.",
+      "Partnered up to design and prototype the agent, deployed on Vercel. Integrated Gemini for conversation handling, Supabase for lead storage, and Resend for automated follow-up emails; authored a technical specification covering architecture, data flow, and APIs, demonstrating end-to-end AI solution development.",
   },
   {
     id: "go-apricot",
@@ -408,7 +435,7 @@ export const projects: Project[] = [
       "https://embed.figma.com/design/90lijAgk5ZeqkDhio7gfR1/Capstone-Employee?node-id=0-1&embed-host=share",
     outcome: "App Store-ready cross-platform build, validated through an interactive prototype and user testing.",
     contribution:
-      "Lead designer and developer — led the team, established the Git workflow, and led pull request reviews to keep code quality consistent.",
+      "Capstone lead designer and front-end developer — led the team, established the Git workflow, and led pull request reviews to keep code quality consistent.",
     details:
       "Led a team in designing and building a cross-platform mobile app in React Native (Expo), TypeScript, and Tailwind CSS, from concept to App Store-ready build. Validated the design with an interactive Figma prototype and user testing; established the team Git workflow and led pull request reviews.",
   },
@@ -440,9 +467,9 @@ export const projects: Project[] = [
     device: "desktop",
     github: "https://github.com/SaladStik/Firewatch",
     outcome: "A pre-ignition risk view for three western provinces, pitched with a full business case.",
-    contribution: "Co-built the tool and wrote the business proposal and pitch.",
+    contribution: "Built the tool at the IEEE hackathon and contributed the business proposal and pitch.",
     details:
-      "Co-built a wildfire risk prediction tool that estimates fire danger before ignition across Alberta, British Columbia, and Saskatchewan; contributed the business proposal and pitch.",
+      "Built a wildfire risk prediction tool at an IEEE hackathon that estimates fire danger before ignition across Alberta, British Columbia, and Saskatchewan; contributed the business proposal and pitch.",
   },
   {
     id: "mlc",

@@ -1,5 +1,6 @@
 import { Navbar } from "@/app/components/layout/navbar";
 import { AboutSection } from "@/app/components/sections/about-section";
+import { CertificationsSection } from "@/app/components/sections/certifications-section";
 import { ContactSection } from "@/app/components/sections/contact-section";
 import { ExperienceSection } from "@/app/components/sections/experience-section";
 import { HeroSection } from "@/app/components/sections/hero-section";
@@ -24,6 +25,7 @@ export default function PortfolioPage() {
         <ExperienceSection />
         <ProjectsSection />
         <SkillsSection />
+        <CertificationsSection />
         <VolunteerSection />
         <ContactSection />
       </main>
